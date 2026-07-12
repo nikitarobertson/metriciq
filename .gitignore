@@ -1,0 +1,28 @@
+# Secrets
+.env
+.env.*
+
+# ChromaDB vector store (rebuilt via run_ingest.py)
+chroma_db/
+chroma/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+env/
+
+# Data artifacts (regenerated)
+data/generated/
+*.duckdb
+*.duckdb.wal
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
